@@ -6,7 +6,7 @@ import DashboardPage from "./pages/DashboardPage"
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/school-app-mvp">
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/login" element={<LoginPage />} />
